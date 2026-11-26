@@ -4,11 +4,15 @@
 [![rank](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/ShiXin0527/u-motasimfuad-texts-from-your-future-self-dd44595e/rank.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-texts-from-your-future-self-dd44595e)
 [![reward](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/ShiXin0527/u-motasimfuad-texts-from-your-future-self-dd44595e/reward.svg)](https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-texts-from-your-future-self-dd44595e)
 
-Prints a one-line comedy entry for the make.fun bounty “Texts From Your Future Self”.
+Your future self texts you back — my entry for the make.fun bounty “Texts From Your Future Self”.
 
-## The joke
+## The text
 
-> Future me just texted: stop reading this joke and go fix the bug — past me already knew, and future me is still waiting.
+> Text from future me: don't worry, the bug fixes itself — in the next timeline. This one just sits here and watches. Also: back up your work.
+
+## How it works
+
+`main.py` holds the text in one string and prints it. No arguments, no dependencies — just the message.
 
 ## Run it
 
