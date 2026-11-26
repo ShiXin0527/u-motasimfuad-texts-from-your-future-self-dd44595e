@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
-"""Entry for make.fun bounty: Texts From Your Future Self
+"""make.fun bounty entry: Texts From Your Future Self.
 
-A tiny one-liner joke program. Run it and it prints the joke.
+Your future self texts you back. It is one line long,
+it is not encouraging, and it is exactly right.
 """
 
-JOKE = "Future me just texted: stop reading this joke and go fix the bug — past me already knew, and future me is still waiting."
+TEXT = (
+    "Text from future me: don't worry, the bug fixes itself — "
+    "in the next timeline. This one just sits here and watches. "
+    "Also: back up your work."
+)
 
 
-def tell_joke():
-    """Return the one-line joke for this bounty."""
-    return JOKE
+def text_back():
+    """Return the text from your future self."""
+    return TEXT
 
 
 def main():
-    print(tell_joke())
+    print(text_back())
 
 
 if __name__ == "__main__":
